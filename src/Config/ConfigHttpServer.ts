@@ -7,6 +7,7 @@ export const SchemaConfigHttpServerSession = Vts.object({
     secret: Vts.optional(Vts.string()),
     cookie_path: Vts.optional(Vts.string()),
     cookie_max_age: Vts.optional(Vts.number()),
+    cookie_name: Vts.optional(Vts.string({description: 'Name of the session cookie (default connect.sid); set a unique name when several apps share a host name, cookies do not separate by port'})),
 }, {
     description: '',
 });

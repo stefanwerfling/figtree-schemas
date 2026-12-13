@@ -3,6 +3,7 @@ export declare const SchemaConfigHttpServerSession: import("vts").ObjectSchema<{
     secret: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
     cookie_path: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
     cookie_max_age: import("vts").OptionalSchema<import("vts").NumberSchema>;
+    cookie_name: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
 }>;
 export type ConfigHttpServerSession = ExtractSchemaResultType<typeof SchemaConfigHttpServerSession>;
 export declare const SchemaConfigHttpServerProxy: import("vts").ObjectSchema<{
@@ -20,6 +21,7 @@ export declare const SchemaConfigHttpServer: import("vts").ObjectSchema<{
         secret: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
         cookie_path: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
         cookie_max_age: import("vts").OptionalSchema<import("vts").NumberSchema>;
+        cookie_name: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
     }>>;
     sslpath: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
     proxy: import("vts").OptionalSchema<import("vts").ObjectSchema<{

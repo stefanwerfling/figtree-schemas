@@ -44,6 +44,7 @@ export declare const SchemaConfigBackendOptions: import("vts").ObjectSchema<{
             secret: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
             cookie_path: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
             cookie_max_age: import("vts").OptionalSchema<import("vts").NumberSchema>;
+            cookie_name: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
         }>>;
         sslpath: import("vts").OptionalSchema<import("vts").StringSchema<import("vts").StringSchemaOptions>>;
         proxy: import("vts").OptionalSchema<import("vts").ObjectSchema<{

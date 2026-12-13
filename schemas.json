@@ -747,6 +747,17 @@
                       "types": []
                     },
                     "description": ""
+                  },
+                  {
+                    "unid": "053f3688-c5e1-4d32-aa9e-bda47e3afeb0",
+                    "name": "cookie_name",
+                    "type": {
+                      "type": "string",
+                      "optional": true,
+                      "array": false,
+                      "types": []
+                    },
+                    "description": "Name of the session cookie (default connect.sid); set a unique name when several apps share a host name, cookies do not separate by port"
                   }
                 ],
                 "description": ""
